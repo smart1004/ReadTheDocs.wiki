@@ -1,5 +1,9 @@
 Welcome to the ReadTheDocs wiki!
 
+pandas
+https://dandyrilla.github.io/2017-08-12/pandas-10min/   
+
+
 https://docs.python.org/ko/3/tutorial/inputoutput.html
 
 jep   
