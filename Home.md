@@ -1,5 +1,6 @@
 Welcome to the ReadTheDocs wiki!
 
+https://docs.python.org/ko/3/tutorial/inputoutput.html
 
 jep   
 http://tkyoo.tistory.com/71   
