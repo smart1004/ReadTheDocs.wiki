@@ -1,5 +1,7 @@
 Welcome to the ReadTheDocs wiki!
 
+https://realpython.com/python-testing/
+
 logging in python   
 http://hamait.tistory.com/880   
 https://stackoverflow.com/questions/1508467/log-exception-with-traceback
@@ -22,4 +24,6 @@ http://linuxism.tistory.com/3
 
 dplyr impaladb   
 https://github.com/piersharding/dplyrimpaladb/issues/7   
+
+
 
