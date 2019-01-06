@@ -2,6 +2,8 @@ Welcome to the ReadTheDocs wiki!
 
 logging in python   
 http://hamait.tistory.com/880   
+https://stackoverflow.com/questions/1508467/log-exception-with-traceback
+
 
 pandas
 https://dandyrilla.github.io/2017-08-12/pandas-10min/   
