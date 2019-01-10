@@ -1,4 +1,6 @@
 Welcome to the ReadTheDocs wiki!
+https://wikidocs.net/28  파이썬 일반
+
 
 https://realpython.com/python-testing/
 
