@@ -1,3 +1,5 @@
+http://goodtogreate.tistory.com/entry/Python%EC%97%90%EC%84%9C-rpy2%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-ROjbect-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0
+
 
 https://rpy2.readthedocs.io/en/version_2.8.x/   
 https://stackoverflow.com/questions/51722253/how-to-load-rs-rdata-files-into-python   
