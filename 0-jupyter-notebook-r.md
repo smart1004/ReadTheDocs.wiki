@@ -1,4 +1,7 @@
-아래 위치에서 r.exe를 실행하고
+http://yahwang.tk/posts/27
+
+아래 위치에서 r.exe를 실행하고, 즉 터미널에서 실행해야 한다.
+
 C:\Program Files\R\R-3.4.4\bin
 다음 명령을 실행하면 된다.
 install.packages('devtools')
@@ -33,6 +36,7 @@ Windows 10
 install.packages('devtools')
 devtools::install_github('IRkernel/IRkernel')
 IRkernel::installspec()
+
 IRkernel::installspec() 실행 시 다음과 같은 오류가 생길 수 있다.
 
 Error in IRkernel::installspec() :
