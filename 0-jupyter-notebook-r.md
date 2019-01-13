@@ -1,7 +1,8 @@
 Anaconda 환경에서 R 설치
 conda를 활용하여 R과 IRkernel을 동시에 설치한다.
 
-conda install r-irkernel
+-
+conda install r-irkernel <<<< 패키지 충돌 등이 존재한다.
 이 설치만으로 R을 바로 Jupyter에서 사용할 수 있다.
 
 
@@ -12,7 +13,6 @@ http://yahwang.tk/posts/27
 C:\Program Files\R\R-3.4.4\bin
 다음 명령을 실행하면 된다.
 install.packages('devtools')
-
 devtools::install_github('IRkernel/IRkernel')
 
 > IRkernel::installspec()
