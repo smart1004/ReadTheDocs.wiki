@@ -1,3 +1,19 @@
+아래 위치에서 r.exe를 실행하고
+C:\Program Files\R\R-3.4.4\bin
+다음 명령을 실행하면 된다.
+install.packages('devtools')
+
+devtools::install_github('IRkernel/IRkernel')
+
+> IRkernel::installspec()
+[InstallKernelSpec] Installed kernelspec ir in C:\Users\kusun\AppData\Roaming\jupyter\kernels\ir
+
+C:\ProgramData\Anaconda3\envs\pytorch\Scripts\jupyter-notebook.exe --kernel=ir
+
+-----------
+
+
+
 https://pygot.wordpress.com/2017/09/09/r-package-install-from-github-with-devtools/
 
 https://github.com/IRkernel/IRkernel
