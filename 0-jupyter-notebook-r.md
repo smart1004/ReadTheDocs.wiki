@@ -1,6 +1,6 @@
 Anaconda를 이용하여 R 설치하기
 
-http://yahwang.tk/posts/27
+http://yahwang.tk/posts/27   <<< 좋다. 굿
 
 ----
 
