@@ -1,6 +1,12 @@
+Anaconda를 이용하여 R 설치하기
+
+http://yahwang.tk/posts/27
+
+----
+
 http://goodtogreate.tistory.com/entry/Jupyter-Notebook%EC%9C%BC%EB%A1%9C-R-%EC%8B%A4%ED%96%89
 
-Anaconda를 이용하여 R 설치하기
+
 
 jupyter-notebook r
 
