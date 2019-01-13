@@ -1,3 +1,5 @@
+https://github.com/IRkernel/IRkernel
+
 Jupyter notebook에서 R을 이용하기 (IRkernel) :: Deep Play
 https://3months.tistory.com/332
 2018. 10. 5. - 다음 devtools를 이용해 IRkernel을 설치합니다. devtools::install_github('IRkernel/IRkernel'). # or devtools::install_local('IRkernel-master.tar.gz').
