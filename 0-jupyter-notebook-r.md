@@ -1,3 +1,10 @@
+Anaconda 환경에서 R 설치
+conda를 활용하여 R과 IRkernel을 동시에 설치한다.
+
+conda install r-irkernel
+이 설치만으로 R을 바로 Jupyter에서 사용할 수 있다.
+
+
 http://yahwang.tk/posts/27
 
 아래 위치에서 r.exe를 실행하고, 즉 도스커맨드 창(터미널)에서 실행해야 한다.
