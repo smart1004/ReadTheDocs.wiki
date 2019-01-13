@@ -1,4 +1,7 @@
 Welcome to the ReadTheDocs wiki!   
+install-tensorflow   
+https://github.com/smart1004/learn_src/wiki/tensorflow_install  
+
 
 https://rpy2.github.io/doc/latest/html/overview.html#installation   
 
