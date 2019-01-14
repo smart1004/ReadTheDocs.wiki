@@ -1,7 +1,9 @@
 Welcome to the ReadTheDocs wiki!   
 
-boostnote-개발자를-위한-데스크탑-노트-앱   
-https://medium.com/witinweb/boostnote-%EA%B0%9C%EB%B0%9C%EC%9E%90%EB%A5%BC-%EC%9C%84%ED%95%9C-%EB%8D%B0%EC%8A%A4%ED%81%AC%ED%83%91-%EB%85%B8%ED%8A%B8-%EC%95%B1-fe862cfc1a05
+boostnote-개발자를-위한-데스크탑-노트-앱 
+https://www.makeuseof.com/tag/best-note-taking-tools-programmers/
+
+
 
 install-tensorflow   
 https://github.com/smart1004/learn_src/wiki/tensorflow_install  
