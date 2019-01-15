@@ -1,5 +1,13 @@
 Welcome to the ReadTheDocs wiki!   
 
+plotnine : r의 ggplot
+
+pd melt
+missingno 결측치 패턴을 시각화
+https://www.youtube.com/watch?v=GlJVV43O8po
+
+
+
 boostnote-개발자를-위한-데스크탑-노트-앱 
 https://www.makeuseof.com/tag/best-note-taking-tools-programmers/
 
