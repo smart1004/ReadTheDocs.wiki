@@ -13,3 +13,10 @@ saltstack
 
 RxPY
 https://www.youtube.com/watch?v=GlAe4JJ28Rc
+
+https://www.youtube.com/watch?v=ugm706IAqg0
+파이콘 한국 2018 프로그램 2
+https://www.youtube.com/watch?v=ugm706IAqg0
+파이콘
+
+numpy in place operation
