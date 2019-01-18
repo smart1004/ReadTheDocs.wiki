@@ -1,3 +1,8 @@
+
+conda jupyter remove kernel
+
+
+---
 Anaconda 환경에서 R 설치
 conda를 활용하여 R과 IRkernel을 동시에 설치한다.
 
