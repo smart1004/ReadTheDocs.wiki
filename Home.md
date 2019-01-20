@@ -1,5 +1,10 @@
-Rapid Environment Editor
-https://soooprmx.com/archives/6471
+
+
+파이썬을 명령 프롬프트에서 실행하는 방법   
+https://soooprmx.com/archives/6471   
+
+Rapid Environment Editor   
+https://www.rapidee.com/en/download  
 
 Welcome to the ReadTheDocs wiki!   
 
