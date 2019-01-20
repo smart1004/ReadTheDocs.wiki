@@ -9,3 +9,4 @@ https://www.pycon.kr/2015/program/41
 
 https://snakemake.readthedocs.io/en/stable/tutorial/setup.html
 
+Setup a Linux VM with Vagrant under Windows
