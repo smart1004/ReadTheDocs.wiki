@@ -1,3 +1,6 @@
+Pandas DataFrame을 병렬처리 하는 방법  
+https://swalloow.github.io/pandas-parallel  
+
 https://medium.com/dunder-data/selecting-subsets-of-data-in-pandas-6fcd0170be9c
 
 pandas 조건 행 삭제   
