@@ -1,3 +1,5 @@
+https://nittaku.tistory.com/114
+
 Dask 사용법 기초   
 https://datascienceschool.net/view-notebook/2282b75b2a63448087b77269885c27cb/  
 
