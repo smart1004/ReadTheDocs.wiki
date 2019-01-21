@@ -1,3 +1,6 @@
+Dask 사용법 기초   
+https://datascienceschool.net/view-notebook/2282b75b2a63448087b77269885c27cb/  
+
 Dask is a flexible library for parallel computing in Python.
 https://dask.readthedocs.io/en/latest/
 
