@@ -1,4 +1,6 @@
-
+pandas 조건 행 삭제   
+http://nittaku.tistory.com/112   
+ 
 
 파이썬을 명령 프롬프트에서 실행하는 방법   
 https://soooprmx.com/archives/6471   
