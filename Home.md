@@ -7,7 +7,9 @@ https://dask.readthedocs.io/en/latest/
 Pandas DataFrame을 병렬처리 하는 방법  
 https://swalloow.github.io/pandas-parallel  
 
-https://medium.com/dunder-data/selecting-subsets-of-data-in-pandas-6fcd0170be9c
+https://medium.com/dunder-data/selecting-subsets-of-data-in-pandas-6fcd0170be9c   
+
+https://chriskiehl.com/article/parallelism-in-one-line  
 
 pandas 조건 행 삭제   
 http://nittaku.tistory.com/112   
