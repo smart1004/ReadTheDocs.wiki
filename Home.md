@@ -1,3 +1,6 @@
+Dask is a flexible library for parallel computing in Python.
+https://dask.readthedocs.io/en/latest/
+
 Pandas DataFrame을 병렬처리 하는 방법  
 https://swalloow.github.io/pandas-parallel  
 
