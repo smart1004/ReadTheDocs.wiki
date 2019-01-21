@@ -1,3 +1,5 @@
+https://medium.com/dunder-data/selecting-subsets-of-data-in-pandas-6fcd0170be9c
+
 pandas 조건 행 삭제   
 http://nittaku.tistory.com/112   
 
