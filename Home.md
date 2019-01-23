@@ -1,3 +1,6 @@
+싸이파이, 대스크, 눔바, 싸이썬, HPAT··· 더 좋아진 필수 파이썬 툴 5종
+http://www.ciokorea.com/news/35975
+
 https://nittaku.tistory.com/114
 
 Dask 사용법 기초   
