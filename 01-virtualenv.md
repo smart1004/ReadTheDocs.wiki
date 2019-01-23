@@ -17,15 +17,13 @@ Installing collected packages: virtualenv
   Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
 
 
-
-
 Python.exe -m virtualenv py35_env
 
 C:\Programs\Python35
 C:\Programs\Python35\Python.exe -m virtualenv psc_env
 py -m virtualenv C:\ProgramData\psc_env
 
-py -m virtualenv C:\ProgramData\psc_env   <<<<<<<<<<
+py -m virtualenv C:\ProgramData\psc_env      <<<<<<<<<<
 Using base prefix 'C:\\_tools\\python36'
 New python executable in C:\ProgramData\psc_env\Scripts\python.exe
 Installing setuptools, pip, wheel...
