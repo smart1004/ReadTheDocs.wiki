@@ -120,3 +120,6 @@ pip install psycopg2==2.7.1
 pip install Flask==1.0.2
 pip install Flask-Cors==3.0.4
 pip install flask-restful
+
+# Library dependencies for the python code.  You need to install these with
+# `pip install -r requirements.txt` before you can run this.
