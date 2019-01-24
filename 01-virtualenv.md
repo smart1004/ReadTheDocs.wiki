@@ -128,3 +128,21 @@ pip install flask-restful
 # `pip install -r requirements.txt` before you can run this.
 
 https://medium.com/@dan_kim/%ED%8C%8C%EC%9D%B4%EC%8D%AC-%EC%B4%88%EC%8B%AC%EC%9E%90%EB%A5%BC-%EC%9C%84%ED%95%9C-pip-%EA%B7%B8%EB%A6%AC%EA%B3%A0-virtualenv-%EC%86%8C%EA%B0%9C-a53512fab3c2
+
+=============================
+Python -m pip install --upgrade pip
+
+
+Quoting from https://pip.pypa.io/en/stable/user_guide/#config-file
+
+On Windows the configuration file is %APPDATA%\pip\pip.ini.
+
+C:\Users\poscouser\AppData\Roaming\pip
+
+C:\Users\poscouser\AppData\Roaming\Python\Python36\Scripts
+
+py -m virtualenv C:\ProgramData\venv36_2
+
+C:\ProgramData\venv36_2\Scripts\activate
+
+
