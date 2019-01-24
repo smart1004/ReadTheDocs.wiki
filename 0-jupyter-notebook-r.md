@@ -1,6 +1,6 @@
 http://yahwang.tk/posts/27
  
-R을 따로 설치한 경우
+# R을 따로 설치한 경우
 R에서 실행해야할 코드는 Rstudio가 아닌 R 자체에서 사용해야 한다.
 
 Windows 10
@@ -26,7 +26,6 @@ C:\ProgramData\psc_env\Scripts;
 C:\ProgramData\psc_env\Lib\site-packages;
 C:\ProgramData\psc_env\Lib;
 
- 
 
 다시 IRkernel::installspec()을 실행하면 된다.
 
