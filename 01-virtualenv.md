@@ -1,3 +1,5 @@
+https://python-guide-kr.readthedocs.io/ko/latest/dev/virtualenvs.html
+
 C:\Programs\Python35
 
 Python -m pip install --upgrade pip
