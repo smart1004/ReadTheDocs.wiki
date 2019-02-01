@@ -1,3 +1,5 @@
+%load_ext line_profiler  
+
 Test-Driven Data Analysis - Nick Radcliffe   
 https://www.youtube.com/watch?v=fw6P6VFPo24&index=7&list=PLGVZCDnMOq0ovNxfxOqYcBcQOIny9Zvb-   
 
