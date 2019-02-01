@@ -1,3 +1,6 @@
+Test-Driven Data Analysis - Nick Radcliffe   
+https://www.youtube.com/watch?v=fw6P6VFPo24&index=7&list=PLGVZCDnMOq0ovNxfxOqYcBcQOIny9Zvb-   
+
 싸이파이, 대스크, 눔바, 싸이썬, HPAT··· 더 좋아진 필수 파이썬 툴 5종
 http://www.ciokorea.com/news/35975
 
