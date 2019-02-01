@@ -15,3 +15,5 @@ http://docs.dask.org/en/latest/_downloads/daskcheatsheet.pdf
 Compute multiple outputs at once   
 dask.compute(x.min(), x.max())  
 
+•https://distributed.dask.org/en/latest/
+
