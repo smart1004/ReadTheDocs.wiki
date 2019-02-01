@@ -1,3 +1,8 @@
+Making the Big Data ecosystem work together with Python - Holden Karau  
+PySpark를 사용하라는 것 같다.
+https://www.youtube.com/watch?v=LOHVKYtUO-o&index=2&list=PLGVZCDnMOq0ovNxfxOqYcBcQOIny9Zvb-  
+
+
 %load_ext line_profiler  
 
 Test-Driven Data Analysis - Nick Radcliffe   
