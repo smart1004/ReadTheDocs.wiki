@@ -12,3 +12,6 @@ http://docs.dask.org/en/latest/dataframe-design.html
 http://docs.dask.org/en/latest/_downloads/daskcheatsheet.pdf
 
 
+Compute multiple outputs at once   
+dask.compute(x.min(), x.max())  
+
