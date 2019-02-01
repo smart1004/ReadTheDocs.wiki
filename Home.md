@@ -2,6 +2,9 @@ Making the Big Data ecosystem work together with Python - Holden Karau
 PySpark를 사용하라는 것 같다.
 https://www.youtube.com/watch?v=LOHVKYtUO-o&index=2&list=PLGVZCDnMOq0ovNxfxOqYcBcQOIny9Zvb-  
 
+Going Full Stack with Data Science: Using Technical Readiness.  
+https://www.youtube.com/watch?v=huqpXMNFD54  
+
 
 %load_ext line_profiler  
 
