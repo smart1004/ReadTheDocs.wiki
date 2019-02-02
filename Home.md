@@ -94,5 +94,5 @@ http://linuxism.tistory.com/3
 dplyr impaladb   
 https://github.com/piersharding/dplyrimpaladb/issues/7   
 
-
-
+Advanced Metaphors in Coding with Python  
+https://www.youtube.com/watch?v=R2ipPgrWypI  
