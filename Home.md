@@ -1,3 +1,7 @@
+Methods for Interpretable Machine Learning   
+https://www.youtube.com/watch?v=7-XGllMf2ZI  
+
+
 Clean Code in Jupyter notebooks, using Python   
 https://www.youtube.com/watch?v=2QLgf2YLlus   
 
