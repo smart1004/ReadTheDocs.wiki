@@ -1,3 +1,6 @@
+* Apache Spark로 시작하는 머신러닝 입문
+https://www.youtube.com/watch?v=PRLz11vv7VA
+
 * Python + Spark, 머신러닝을 위한 완벽한 결혼  
 https://www.youtube.com/watch?v=JEBNNE09JEQ  
 
