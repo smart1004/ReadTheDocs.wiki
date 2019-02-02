@@ -1,3 +1,5 @@
+Successfully installed dask-glm-0.2.0 dask-ml-0.11.0 multipledispatch-0.6.0 scikit-learn-0.20.2
+
 %load_ext line_profiler  
 
 https://hub.mybinder.org/user/dask-dask-examples-de1z39ox/lab  
