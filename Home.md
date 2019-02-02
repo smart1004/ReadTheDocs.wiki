@@ -1,8 +1,8 @@
 Successfully installed dask-glm-0.2.0 dask-ml-0.11.0 multipledispatch-0.6.0 scikit-learn-0.20.2
 
-%load_ext line_profiler  
-
-https://hub.mybinder.org/user/dask-dask-examples-de1z39ox/lab  
+%load_ext line_profiler   
+hub.mybinder.org   
+https://github.com/dask/dask-tutorial   
 
 dask-ml Pipelines and Composite Estimators   
 http://ml.dask.org/preprocessing.html#   
