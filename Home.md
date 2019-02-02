@@ -1,4 +1,10 @@
-* Apache Spark로 시작하는 머신러닝 입문
+spark notebook 간단하다고 한다.   
+
+zeppelin windows
+
+
+* Apache Spark로 시작하는 머신러닝 입문 
+타이타닉 데이터를 사용해 Spark를 사용해 머신러닝
 https://www.youtube.com/watch?v=PRLz11vv7VA
 
 * Python + Spark, 머신러닝을 위한 완벽한 결혼  
