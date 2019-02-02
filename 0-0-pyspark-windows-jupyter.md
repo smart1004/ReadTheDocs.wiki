@@ -17,7 +17,7 @@ jupyter toree install --spark_home=C:\java\spark\spark-2.2.3-bin-hadoop2.7\
 [ToreeInstall] Installed kernelspec apache_toree_scala in C:\ProgramData\jupyter\kernels\apache_toree_scala
 
 
-
+------------------------------------------------------------------------
 # C:\ProgramData\jupyter\kernels\apache_toree_scala\kernel.json
 
   "argv": [
@@ -25,8 +25,10 @@ jupyter toree install --spark_home=C:\java\spark\spark-2.2.3-bin-hadoop2.7\
 
 
 
-#run.cmd
-@echo off
+#run.cmd  
+#아래 사이트를 참고했다 
+#https://stackoverflow.com/questions/39486351/work-with-jupyter-on-windows-and-apache-toree-kernel-for-spark-compatibility  
+@echo off   
 
 set PROG_HOME=%~dp0..
 
