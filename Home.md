@@ -1,5 +1,5 @@
 dask-ml Pipelines and Composite Estimators   
-https://dask-ml.readthedocs.io/en/latest/compose.html   
+http://ml.dask.org/preprocessing.html#   
 
 
 Making the Big Data ecosystem work together with Python - Holden Karau  
