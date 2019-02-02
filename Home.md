@@ -1,3 +1,6 @@
+* Python + Spark, 머신러닝을 위한 완벽한 결혼  
+https://www.youtube.com/watch?v=JEBNNE09JEQ  
+
 * Auto-scalable microservices for Machine Learning @ UnifyID   
 https://www.youtube.com/watch?v=f3PfEctffAU   
 
