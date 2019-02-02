@@ -1,3 +1,7 @@
+dask-ml Pipelines and Composite Estimators   
+https://dask-ml.readthedocs.io/en/latest/compose.html   
+
+
 Making the Big Data ecosystem work together with Python - Holden Karau  
 PySpark를 사용하라는 것 같다.
 https://www.youtube.com/watch?v=LOHVKYtUO-o&index=2&list=PLGVZCDnMOq0ovNxfxOqYcBcQOIny9Zvb-  
