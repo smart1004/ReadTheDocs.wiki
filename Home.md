@@ -1,3 +1,10 @@
+Clean Code in Jupyter notebooks, using Python   
+https://www.youtube.com/watch?v=2QLgf2YLlus   
+
+https://dzone.com/articles/pushing-jupyter-notebooks-to-production
+
+
+
 run-jupyter-notebook-script-from-terminal   
 http://deeplearning.lipingyang.org/2018/03/28/run-jupyter-notebook-script-from-terminal/  
 
