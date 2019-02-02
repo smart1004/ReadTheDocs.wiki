@@ -1,3 +1,7 @@
+%load_ext line_profiler  
+
+https://hub.mybinder.org/user/dask-dask-examples-de1z39ox/lab  
+
 dask-ml Pipelines and Composite Estimators   
 http://ml.dask.org/preprocessing.html#   
 
