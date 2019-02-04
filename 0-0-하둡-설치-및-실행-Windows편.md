@@ -1,9 +1,10 @@
 
 하둡-설치-및-실행-Windows편
-
-
-   
+  
 hadoop windows 64bit binaries  
+
+https://medium.com/@shwetabh.dixit/hadoop-installation-on-windows-bf699ce088ab   
+
 
 https://github.com/MuhammadBilalYar/Hadoop-On-Window/wiki/Step-by-step-Hadoop-2.8.0-installation-on-Window-10
 
