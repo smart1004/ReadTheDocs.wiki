@@ -14,6 +14,7 @@ from dask.distributed import Client
 client = Client("cluster-address:8786")
 results = compute(*values, scheduler='distributed')
 
-@@@@@@@@@@@@@@@@
+@@@@@@@@@@@@@@@@   
 https://stackoverflow.com/questions/42550529/dask-how-would-i-parallelize-my-code-with-dask-delayed
 
+https://stackoverflow.com/questions/44654906/parallel-excel-sheet-read-from-dask
